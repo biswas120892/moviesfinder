@@ -1,0 +1,25 @@
+{
+  "BOT_TOKEN": "8488046844:AAE_S8nhje-CGztQs5sKSV4-9_NkwQPONns",
+  "TMDB_API_KEY": "bc51684f10e4d1df6f3007704f174fde",
+  "SHORTENER_API": "",
+  "SHORTENER_DOMAIN": "",
+  "WHITELISTED_DOMAINS": [
+    "vidsrc.vip",
+    "vidsrc.icu",
+    "autoembed.cc",
+    "2embed.cc",
+    "embed.su",
+    "multiembed.mov",
+    "youtube.com",
+    "youtu.be",
+    "tmdb.org",
+    "easrv.cl"
+  ],
+  "ALLOW_ADULT": true,
+  "DELETE_AFTER_SECONDS": 60,
+  "ADMINS": [],
+  "PAYMENT_PROVIDER": "manual",
+  "DOWNLOAD_BOT": "@link_provided_god_bot",
+  "VAST_URL": "https://go.easrv.cl/vast.go?spaceid=8177971",
+  "HOSTING": "railway"
+}
